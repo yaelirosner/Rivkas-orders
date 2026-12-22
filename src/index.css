@@ -1,0 +1,32 @@
+:root { --navy: #2b3075; --teal: #0fd6ac; --mint: #cdf5ec; --coral: #d9463f; --soft: #f4f4f9; }
+* { box-sizing: border-box; }
+body { margin: 0; direction: rtl; background: var(--soft); color: var(--navy); font-family: "Segoe UI", Arial, sans-serif; }
+main { max-width: 640px; margin: auto; padding: 24px 16px; }
+h1 { border-bottom: 5px solid var(--teal); padding-bottom: 8px; }
+h2 { font-size: 18px; margin: 0; }
+nav { display: flex; gap: 8px; margin-bottom: 16px; }
+button { font: inherit; cursor: pointer; border-radius: 20px; padding: 8px 18px; }
+.tab { border: 1px solid var(--mint); background: white; color: var(--navy); }
+.tab.active { background: var(--navy); color: white; }
+.primary { border: 0; background: var(--navy); color: white; }
+.card { background: white; border-radius: 16px; padding: 20px; margin-bottom: 12px; }
+label { display: block; margin-bottom: 10px; }
+input { display: block; width: 100%; font: inherit; padding: 8px; border: 1px solid #d5d6e5; border-radius: 8px; }
+.items { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
+.item { background: var(--soft); border-radius: 12px; padding: 10px; font-weight: 600; }
+.item small { display: block; font-weight: normal; margin-bottom: 4px; }
+.over, [role="status"] { color: var(--coral); }
+.over input { border-color: var(--coral); }
+.deposit { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; }
+.cancel { border: 1px solid var(--coral); background: #fdecec; color: var(--coral); }
+.cancel:hover { background: var(--coral); color: white; }
+.unpaid { border-right: 6px solid #9be5d5; }
+.tab.alert { background: var(--coral); border-color: var(--coral); color: white; font-weight: 700; }
+.tab.alert { animation: pulse 1s ease-in-out 3; }
+@keyframes pulse { 50% { transform: scale(1.08); } }
+summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+summary::after { content: "▾"; margin-right: auto; }
+details[open] summary::after { content: "▴"; }
+.badge { background: var(--mint); border-radius: 12px; padding: 2px 12px; }
+.badge.alert { background: var(--coral); color: white; }
+.who strong { display: block; }
