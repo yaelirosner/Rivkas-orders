@@ -2,8 +2,6 @@ import { useState } from "react";
 
 const STOCK = { "שולחנות": 30, "כיסאות": 250, "מפות": 60, "מיחמים": 12, "תנורי חימום": 6 };
 const EMPTY = { date: "", name: "", phone: "", address: "", items: {} };
-// התאריך של היום לפי השעון המקומי, בפורמט YYYY-MM-DD
-// התאריך של מחר, בפורמט YYYY-MM-DD
 const tomorrow = () => {
   const d = new Date();
   d.setDate(d.getDate() + 1);
