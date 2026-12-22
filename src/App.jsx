@@ -30,8 +30,6 @@ export default function App() {
         {tabButton("list", `רשימת הזמנות (${upcoming.length})`)}
         {tabButton("history", `היסטורית הזמנות (${past.length})`)}
       </nav>
-
-      {/* hidden ולא מחיקה, כדי שטופס שמולא חלקית לא יימחק */}
       <div hidden={tab !== "new"}>
         <OrderForm orders={orders} onAdd={(order) => setOrders([...orders, order])} />
       </div>
